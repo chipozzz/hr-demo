@@ -33,7 +33,7 @@ tr.click:hover{background:#f3f7ff;cursor:pointer}
 .al{border-left:4px solid var(--yel);background:#fffbea;padding:6px 9px;border-radius:4px;margin-bottom:6px;font-size:13px}.al.red{border-color:var(--red);background:#fdf0f0}
 .tabs{display:flex;gap:16px;border-bottom:1.5px solid var(--line);margin-bottom:12px}.tabs a{padding:8px 2px;color:var(--gray);text-decoration:none;cursor:pointer}.tabs a.on{color:var(--blue);border-bottom:3px solid var(--blue);font-weight:700}
 .modal{position:fixed;inset:0;background:rgba(15,25,45,.35);display:none;align-items:center;justify-content:center;z-index:9}.modal>div{background:#fff;border-radius:12px;padding:18px;width:min(560px,92vw);max-height:86vh;overflow:auto}
-.f{display:grid;grid-template-columns:120px 1fr;gap:9px 10px;align-items:center;margin:10px 0}
+.f{display:grid;grid-template-columns:120px minmax(0,1fr);gap:9px 10px;align-items:center;margin:10px 0}.f>*{min-width:0}.f input,.f select,.f textarea{width:100%;max-width:100%;box-sizing:border-box;text-overflow:ellipsis}
 .login{max-width:520px;margin:60px auto;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:24px}
 .who-btn{display:flex;justify-content:space-between;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:8px;background:#fff;padding:10px 12px;margin-bottom:8px}
 .who-btn:hover{border-color:var(--blue)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;display:none;z-index:20}
